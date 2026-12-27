@@ -8,7 +8,8 @@ import time
 from datetime import datetime
 from html import escape
 
-import streamlit as stimport os
+import streamlit as st
+import os
 
 # Load API keys first
 os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
