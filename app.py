@@ -8,7 +8,11 @@ import time
 from datetime import datetime
 from html import escape
 
-import streamlit as st
+import streamlit as stimport os
+
+# Load API keys first
+os.environ["GOOGLE_API_KEY"] = st.secrets["GOOGLE_API_KEY"]
+os.environ["TAVILY_API_KEY"] = st.secrets["TAVILY_API_KEY"]
 
 from agents import (
     build_reader_agent,
